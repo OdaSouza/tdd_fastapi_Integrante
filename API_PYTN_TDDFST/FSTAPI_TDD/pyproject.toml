@@ -1,0 +1,17 @@
+[project]
+name = "fstapi-tdd"
+version = "0.1.0"
+description = "Sistema FAST_API_TDD para bancos simples (Acho que uma tabela)."
+authors = [
+    {name = "OdaSouza",email = "odair181818@gmail.com"}
+]
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx (>=0.28.1,<0.29.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
